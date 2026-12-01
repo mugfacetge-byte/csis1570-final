@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fill Form</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header id="site-header">
+         <nav>
+            <a href="index.html">Home</a>
+            <a href="cortana.html">Cortana</a>
+            <a href="masterchief.html">Master Chief</a>
+            <a href="sjohnson.html">Sergeant Johnson</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Contact / Fan Form</h1>
+        <form action="http://www.foo.com" method="POST">
+            <div>
+                <label for="name">Name</label>
+                <input name="name" id="name" />
+            </div>
+            <div>
+                <label for="planet">Origin Planet</label>
+                <input name="planet" id="planet" />
+            </div>
+            <div>
+                <label for="zip">ZIP Code</label>
+                <input type="text" id="zip" name="zip" pattern="\d{5}" title="Enter a 5-digit ZIP code"/>
+            </div>    
+            <div>
+                <label for="tel">Telephone Number</label>
+                <input type="tel" id="tel" name="tel" pattern="\d{3}-\d{3}-\d{4}" title="Format:330-941-3000" />
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" />
+            </div>
+            <div>
+                <label for="state">State</label>
+                <select required name="state" id="state">
+                    <option value="" disabled selected>Select a state...</option>
+                    <option value="OH">Ohio</option>
+                    <option value="AK">Alaska</option>
+                    <option value="AZ">Arizona</option>
+                    <option value="AR">Arkansas</option>
+                </select>
+            </div>
+            <fieldset>
+                <legend>Choose your favorite character</legend>
+                <input type="radio" id="masterchief" name="halo" value="M" />
+                <label for="masterchief">Master Chief</label>
+                <input type="radio" id="cortana" name="halo" value="C" />
+                <label for="cortana">Cortana</label>
+                <input type="radio" id="sergeantjohnson" name="halo" value="S" />
+                <label for="sergeantjohnson">Sergeant Johnson</label>
+            </fieldset>
+            <label for="description">Why?</label>
+            <textarea id="description" name="description"></textarea>
+            <div>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+        <video src="./Images/03_Osiris_Infinity_720p.mp4" controls></video>
+        <audio src="./Images/Halo.mp3" controls></audio>
+        <img src="./Images/50054.jpg" alt="Halo artwork" class="topic-image">
+    </main>
+</body>
+</html>
